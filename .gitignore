@@ -1,0 +1,33 @@
+# Ignore Kubernetes Secrets (never commit sensitive data)
+mongo-secret.yaml
+
+# Ignore local environment files
+.env
+*.env
+
+# Ignore Minikube and kubeconfig files
+.kube/
+.kubeconfig
+minikube/
+
+# Ignore log files
+*.log
+
+# Ignore editor/IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.old
+
+# Ignore node_modules if you use Node.js locally
+node_modules/
+
